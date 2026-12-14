@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cafe Paris в Кючук Париж, Пловдив (демо концепция)</title>
+<meta name="description" content="Демо концепция за сайт на квартално кафене в Кючук Париж. Не е официалният сайт на Cafe Paris.">
+<meta name="theme-color" content="#0a1f27">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23bfdde3' d='M0 0h32v16H0z'/%3E%3Cpath fill='%23f45d22' d='M0 16h32v16H0z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Към съдържанието</a>
+<p class="demo">Демо концепция. Това не е официалният сайт на Cafe Paris.</p>
+
+<main id="main">
+
+  <!-- ============ 1. НАЧАЛО ============ -->
+  <section class="hero" aria-labelledby="name">
+    <div class="wrap">
+      <nav class="top" aria-label="Страница">
+        <span class="top__name">Кафе аперитив Париж</span>
+        <a href="#menu">Меню</a>
+        <a class="top__wide" href="#reviews">Отзиви</a>
+        <a class="top__wide" href="#visit">Къде сме</a>
+      </nav>
+      <h1 id="name">Cafe Paris</h1>
+    </div>
+
+    <div class="hero__body">
+      <!-- СНИМКА: голямата снимка. Смени двата файла в srcset и src, и текста в alt. -->
+      <picture class="hero__photo">
+        <source media="(max-width: 799px)" srcset="img/hero-900.webp">
+        <img src="img/hero-1600.webp" width="1600" height="933" fetchpriority="high"
+             alt="Чаша кафе на дървена маса на открито, зад нея квартални покриви">
+      </picture>
+      <!-- /СНИМКА -->
+
+      <div class="hero__text">
+        <p class="hero__line">Семейно кафене на ул. „Даме Груев“ в Кючук Париж, над 14 години със същото име.</p>
+
+        <!-- РАБОТНО ВРЕМЕ ДНЕС: script.js го смята от таблицата в секция 5.
+             Текстът тук се вижда само ако скриптът не тръгне. -->
+        <p class="today" data-today><span>Работно време</span> <strong>пон.-пет. 7:30-22:00, съб.-нед. 8:00-22:00</strong></p>
+
+        <div class="actions" data-actions>
+          <a class="btn btn--main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cafe+Paris+Plovdiv&amp;destination_place_id=ChIJmfUVnE3QrBQR4ItoZDlDkEI" target="_blank" rel="noopener">Как да стигна</a>
+          <a class="btn" href="tel:+359894711588">Обади се</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ 2. ОТ СУТРИН ДО ВЕЧЕР ============ -->
+  <section class="day" data-day aria-labelledby="day-h">
+    <h2 class="sr" id="day-h">Един ден в Cafe Paris</h2>
+    <div class="day__stage">
+
+      <div class="scene scene--am">
+        <div class="scene__text">
+          <p class="clock" data-clock aria-hidden="true">7:30</p>
+          <div class="scene__copy">
+            <h3>Сутрин еспресо</h3>
+            <p>С Lavazza Super Crema. Пиеш го тук или го взимаш за из път.</p>
+          </div>
+        </div>
+        <!-- СНИМКА: сутрин -->
+        <img class="scene__photo" src="img/espresso-1200.webp" srcset="img/espresso-700.webp 700w, img/espresso-1200.webp 1200w" sizes="(max-width: 799px) 100vw, 50vw" width="1200" height="1350"
+             alt="Еспресо в светлосиня чаша върху светла маса">
+        <!-- /СНИМКА -->
+      </div>
+
+      <div class="scene scene--pm" data-evening>
+        <div class="scene__text">
+          <p class="clock" data-clock aria-hidden="true">22:00</p>
+          <div class="scene__copy">
+            <h3>Вечер коктейли</h3>
+            <p>С авторски коктейл взехме второ място в национален конкурс на Lavazza.</p>
+          </div>
+        </div>
+        <!-- СНИМКА: вечер -->
+        <img class="scene__photo" src="img/spritz-1200.webp" srcset="img/spritz-700.webp 700w, img/spritz-1200.webp 1200w" sizes="(max-width: 799px) 100vw, 50vw" width="1200" height="1376"
+             alt="Оранжев шприц с лед и резен портокал на тъмна маса">
+        <!-- /СНИМКА -->
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============ 3. МЕНЮ ============ -->
+  <section class="menu" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <h2 id="menu-h">Меню</h2>
+
+      <!-- ЦЕНИ: НАЧАЛО. Един ред = едно <li>: име, количество (ако има), цена. -->
+      <div class="group">
+        <h3>Кафе</h3>
+        <ul>
+          <li><span>Еспресо Lavazza <small>30 мл</small></span> <b>1,48 €</b></li>
+          <li><span>Капучино</span> <b>2,30 €</b></li>
+          <li><span>Виенско кафе</span> <b>2,05 €</b></li>
+          <li><span>Лате лешник</span> <b>3,83 €</b></li>
+          <li><span>Златно лате</span> <b>3,32 €</b></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Студени напитки</h3>
+        <ul>
+          <li><span>Домашен ябълков сайдер <small>250 мл</small></span> <b>3,53 €</b></li>
+          <li><span>Ябълков бриз <small>350 мл</small></span> <b>2,81 €</b></li>
+          <li><span>Смути банан и ягода <small>400 мл</small></span> <b>3,89 €</b></li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Коктейли</h3>
+        <ul>
+          <li><span>Аперол шприц</span> <b>3,07 €</b></li>
+          <li><span>Мартини шприц</span> <b>3,32 €</b></li>
+        </ul>
+      </div>
+      <!-- ЦЕНИ: КРАЙ -->
+
+      <p class="note">Цените са примерни.</p>
+    </div>
+  </section>
+
+
+  <!-- ============ 4. ОТЗИВИ ============ -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-h">
+    <div class="wrap">
+      <!-- ОЦЕНКА В GOOGLE: смени оценката, броя и датата заедно. -->
+      <div class="rating">
+        <h2 id="reviews-h">Отзиви</h2>
+        <p class="rating__num">4,5</p>
+        <p>от 326 отзива в Google<br><small>към 14.12.2026</small></p>
+      </div>
+      <!-- /ОЦЕНКА -->
+
+      <!-- ОТЗИВИ: НАЧАЛО. Само истински, дума по дума. -->
+      <div class="quotes">
+        <figure>
+          <blockquote>„Много уютно и приятно място. И собствениците, и служителите са много приятни хора.“</blockquote>
+          <figcaption>Отзив в Google</figcaption>
+        </figure>
+        <figure>
+          <blockquote>„Много приятно кафенце, добро обслужване, разкошно кафе и атмосфера.“</blockquote>
+          <figcaption>Отзив в Google</figcaption>
+        </figure>
+        <figure>
+          <blockquote>„Най-добрите Матча напитки в Пловдив!“</blockquote>
+          <figcaption>Отзив в Google</figcaption>
+        </figure>
+      </div>
+      <!-- ОТЗИВИ: КРАЙ -->
+    </div>
+  </section>
+
+
+  <!-- ============ 5. КЪДЕ СМЕ ============ -->
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Къде сме</h2>
+      <address class="street">ул. „Даме Груев“</address>
+
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="lead">4013 Пловдив, Кючук Париж.<br>Има места на открито.</p>
+
+          <!-- РАБОТНО ВРЕМЕ: НАЧАЛО.
+               data-days: 1 = понеделник ... 7 = неделя. Смени и data-open / data-close, и видимия час.
+               Оттук се смята и „Днес“ най-горе. -->
+          <dl class="hours">
+            <div data-days="1-5" data-open="7:30" data-close="22:00"><dt>Понеделник-петък</dt><dd>7:30-22:00</dd></div>
+            <div data-days="6-7" data-open="8:00" data-close="22:00"><dt>Събота-неделя</dt><dd>8:00-22:00</dd></div>
+          </dl>
+          <!-- РАБОТНО ВРЕМЕ: КРАЙ -->
+          <p class="phone">Телефон <a href="tel:+359894711588">089 471 1588</a></p>
+
+          <div class="actions" data-actions>
+            <a class="btn btn--main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cafe+Paris+Plovdiv&amp;destination_place_id=ChIJmfUVnE3QrBQR4ItoZDlDkEI" target="_blank" rel="noopener">Как да стигна</a>
+            <a class="btn" href="tel:+359894711588">Обади се</a>
+          </div>
+
+          <p class="social">
+            <a href="https://www.instagram.com/cafeparisplovdiv/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/CoffeeParisPlovdiv" target="_blank" rel="noopener">Facebook</a>
+          </p>
+        </div>
+
+        <!-- СНИМКА: заведението -->
+        <img class="visit__photo" src="img/room-1200.webp" srcset="img/room-700.webp 700w, img/room-1200.webp 1200w" sizes="(max-width: 799px) 100vw, 50vw" width="941" height="698" loading="lazy"
+             alt="Малко кафене със слънце по масите и под на черни и бели плочки">
+        <!-- /СНИМКА -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Снимките са илюстративни.</p>
+    <!-- АВТОРИ НА СНИМКИТЕ: лицензите го изискват. Махни реда, когато сложиш снимки на кафенето. -->
+    <p class="credits">Автори, през Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Karl_chor_2015-03-13_(Unsplash).jpg">Karl Chor</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>),
+      <a href="https://commons.wikimedia.org/wiki/File:A_cup_of_espresso.jpg">Vee Satayamas</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>),
+      <a href="https://commons.wikimedia.org/wiki/File:Aperol_Spritz_at_Lasipiha.jpg">JIP</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>),
+      <a href="https://commons.wikimedia.org/wiki/File:City_Caf%C3%A9,_Rocha,_Uruguay.jpg">Mx. Granger</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>).
+      Кадрите са изрязани.</p>
+  </div>
+</footer>
+
+<!-- Лента с двата бутона на телефон. Появява се, когато бутоните в страницата не се виждат. -->
+<div class="bar" data-bar>
+  <a class="btn btn--main" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cafe+Paris+Plovdiv&amp;destination_place_id=ChIJmfUVnE3QrBQR4ItoZDlDkEI" target="_blank" rel="noopener">Как да стигна</a>
+  <a class="btn" href="tel:+359894711588">Обади се</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
