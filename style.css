@@ -128,7 +128,11 @@ h1 { text-transform: uppercase; white-space: nowrap; font-size: calc((100vw - 2 
 .bar.is-on { transform: none; visibility: visible; transition: transform .25s var(--ease); }
 .bar .btn { flex: 1; padding-inline: 10px; }
 
-@media (max-width: 799px) { .top .top__wide { display: none; } }
+/* Телефон: името на един ред, трите линка под него */
+@media (max-width: 559px) {
+  .top { flex-wrap: wrap; gap: 0 28px; padding-top: 10px; }
+  .top__name { width: 100%; margin: 0; }
+}
 
 @media (min-width: 800px) {
   :root { --gut: 48px; }
